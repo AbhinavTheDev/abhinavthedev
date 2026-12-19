@@ -1,17 +1,13 @@
-<div align="center">
-  <h1>Hello World, I'm Abhinav! 👋</h1>
-  <p><em>Building real-world solutions through code</em></p>
-  
-  [![Twitter: abhinav_twts](https://img.shields.io/twitter/follow/abhinav_twts?style=social)](https://twitter.com/abhinav_twts)
-  [![Linkedin: say-hi-to-abhinav](https://img.shields.io/badge/-Abhinav-blue?logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/say-hi-to-abhinav/)](https://www.linkedin.com/in/say-hi-to-abhinav/)
-  [![GitHub: AbhinavTheDev](https://img.shields.io/github/followers/AbhinavTheDev?label=follow&style=social)](https://github.com/AbhinavTheDev)
-</div>
+# Hi, I'm Abhinav 👋
+
+I build reliable backend systems, AI agents, and developer tools; favoring clean architecture and open-source tooling over hype.
+
+> [!Note]
+> **Open to SDE, Backend, and AI/ML Engineering roles.**
 
 ## 💫 About Me
 
-> I'm a developer and engineer from India, passionate about Full-stack Development and AI/ML. I love building applications that solve real-world problems.
-
-- 🌱 Learning and building on TypeScript and Next.js, with advance AI technologies
+- 🌱 Learning and building on TypeScript and Python, with advance AI technologies
 - 👯 Member of [**Eddiehub Community**](https://www.eddiehub.org/?r_done=1) and Community Moderator at [Azure Developer Community](https://azdev.reskilll.com/)
 - 💬 Ask me about Web Development, AI/ML, and building developer tools
 - ⚡ Fun fact: Python was my first programming language and remains my favorite!
